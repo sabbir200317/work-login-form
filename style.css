@@ -1,0 +1,122 @@
+*{
+    padding: 0;margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: auto;
+    background-color:skyblue
+}
+.card{
+    background-color:rgb(129, 22, 129);
+    border-radius: 10px;
+    padding: 30px 40px;
+    color: white;
+    border: 1px solid black;
+    /*padding: 23px;*/
+    height: 300px;
+    width: 300px;
+    position: relative;
+    box-shadow: 10px 15px 10px rgba(0, 15, 4, 0.4); /* length,length,blur, colorwith spread*/
+    
+    
+}
+.card h3{
+    font-size: 30px;
+    text-align: center;
+
+}
+.inputbox{
+    margin: 20px 0px;
+    border: 1px solid black;
+    width: 100%;
+    height: 50px;
+    border-radius: 40px;
+    border-color: rgb(228, 231, 234);
+
+
+}
+.inputbox input{
+    width: 80%;
+    height: 100%;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding-left: 15px;
+    color: white;
+    background-color: transparent
+}
+.inputbox input::placeholder{
+    color: white;
+    padding-left: 20px 10px;
+    font-size: 16px;
+}
+.inputbox span{
+    position: absolute;
+    right: 60px;
+    
+
+}
+.inputbox span img{
+    padding-top: 50%;
+    
+}
+
+.remem{
+    display: flex;
+    justify-content: space-between;
+    margin: -10px 0 15px;
+    align-items: center;
+}
+.remem label input{
+    accent-color: rgb(255, 255, 255);
+    margin-right: 3px;
+    
+}
+.remem a{
+    color: white;
+    text-decoration: none;
+}
+.remem a:hover{
+    text-decoration: underline;
+}
+.btn button{
+    width: 100%;
+    padding: 10px 110px;
+    border-radius: 70px;
+    border: 1px solid rgb(7, 0, 0);
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    
+
+}
+.btn button:hover{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+.btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.end{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    
+}
+.end a{
+    color: white;
+    text-decoration: none;
+}
+.end a:hover{
+    text-decoration: underline;
+}
